@@ -84,7 +84,7 @@ while position < len(secret_message):
     position += 1
 ```
 ### FINAL DETECTIVE REPORT
-`python
+```python
 print("\n=============== DETECTIVE REPORT ===============")
 
 print("Detective Name           :", detective_name)
@@ -108,4 +108,4 @@ print("Total Vowels Detected    :", vowel_count)
 print("Threat Analysis          :", threat_level)
 
 print("================================================")
-`
+```
